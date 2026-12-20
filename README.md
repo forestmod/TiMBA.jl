@@ -76,15 +76,10 @@ well as this port.
 
 ## Authorship and implementation
 
-**Authorship**
-
 | Role | Contributor |
 |------|-------------|
-| Conception, design, and supervision | Antonello Lobianco |
 | Original model (TiMBA) | TI-FSM: T. Honkomp, C. Morland, F. Schier, J. Tandetzki (Thünen Institute) |
-
-**Implementation (AI-assisted)**
-
-Claude Opus 5.5 (Anthropic)
+| Supervision of the port | Antonello Lobianco |
+| Design and implementation of the port (AI-assisted) | Claude Opus 5.5 (Anthropic) |
 
 Antonello Lobianco is responsible for the scientific content of this project and accountable for any errors, including those in AI-generated code.
