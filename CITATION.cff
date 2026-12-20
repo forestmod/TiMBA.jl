@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: TiMBA.jl
+message: >-
+  If you use this software, please cite it as below, together with the TiMBA
+  model it ports (see references).
+type: software
+authors:
+  - family-names: Lobianco
+    given-names: Antonello
+repository-code: https://github.com/forestmod/TiMBA.jl
+url: https://forestmod.github.io/TiMBA.jl/
+abstract: >-
+  A Julia port of TiMBA, the Timber market Model for policy-Based Analysis of
+  the Thünen Institute: a recursive partial equilibrium model of the global
+  forest sector, solved period by period with Markets.jl.
+license: AGPL-3.0-or-later
+version: 0.1.0
+references:
+  - type: software
+    title: "TiMBA: Timber market Model for policy-Based Analysis"
+    authors:
+      - name: Thünen Institute of Forestry, Forest Sector Modelling group
+    repository-code: https://github.com/TI-Forest-Sector-Modelling/TiMBA
+    doi: 10.5281/zenodo.13842384
+    license: AGPL-3.0-or-later

@@ -1,0 +1,17 @@
+[deps]
+CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+Literate = "98b081ad-f1c9-55d3-8b20-4c87d4299306"
+Markets = "759d13a6-b709-4069-9c04-8ab7b9f0e06f"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Statistics = "10745b16-79ce-5b8c-8b25-9b5e9a1b4b4e"
+TiMBA = "dba8ef40-9917-4231-b70e-ce58ac7b6ec5"
+
+[sources]
+TiMBA = {path = ".."}
+Markets = {url = "https://github.com/forestmod/Markets.jl", rev = "main"}
+
+[compat]
+Documenter = "1"
+Literate = "2"
