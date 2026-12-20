@@ -5,7 +5,7 @@ Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
 Literate = "98b081ad-f1c9-55d3-8b20-4c87d4299306"
 Markets = "759d13a6-b709-4069-9c04-8ab7b9f0e06f"
 Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
-Statistics = "10745b16-79ce-5b8c-8b25-9b5e9a1b4b4e"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
 TiMBA = "dba8ef40-9917-4231-b70e-ce58ac7b6ec5"
 
 [sources]
